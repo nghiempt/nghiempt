@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">Scientist. Engineer. Founder. Dreamer.</p>
+<p align="left">Scientist . Engineer . Founder . Dreamer</p>
 
 ###
 

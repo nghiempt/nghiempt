@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">Hi, I'm Nghiem, an AI Engineer & Researcher with 5 years of building products and 3 years of research. While AI gets bigger, I make it smaller, more private, and easier to trust.</p>
+<p align="left">An AI Engineer & Researcher with 5 years of building products and 3 years of research. While AI gets bigger, I make it smaller, more private, and easier to trust.</p>
 
 ###
 
